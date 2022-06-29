@@ -13,7 +13,7 @@ Provide a tool to audio recordists and sound designers that can speed up the lab
 This tool provides ROUGH naming of files, and some metadata, with the use of proper, descriptive, clearly spoken slate recordings.
 
 ## What this tool DOES NOT
-I cannot perfectly name all files and metadata.
+It cannot perfectly name all files and metadata.
 There will most likely be errors in the naming. This is due to a multitude of factors including speech-to-text engines selecting phonetically similar words, microphone handling noise, ambient environmental noise, mumbling, mispronunciations, false starts in the slate, off-axis voice recordings, and many more.
 
 ### How some of these issues will be... lessened
