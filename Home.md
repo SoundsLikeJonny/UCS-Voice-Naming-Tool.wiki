@@ -24,6 +24,11 @@ Particularly by:
 - Adding a 'Phonectical Equivalent Terms' feature to conflict resolution, so different ways that the speech-to-text engine interprets words can be auto-resolved via pre-set 'phonetics and term' pairs (i.e. the label 'Rode NTG-2' could be interpreted as 'road n t g too', 'wrote in tea G two', 'rod an tee gee to' and so many others)
 - Adding default case categorizing so if a category and subcategory are not found, they go into the MISC subcategory. But if there's no MISC subcategory, then flag the sound and prompt the user as needing manual input.
 
+## Other Known Issues to Overcome
+- Speed of voice analysis. Analyzing files can be time consuming
+- Cross-platform support for both Mac and Windows
+- Multi-language support
+
 ## About
 This project is starting out of pure laziness when naming. As a sound designer, I find myself wanting to quickly record a few things and get to designing! I don't want to name, edit and add sounds to my library when I'm in the designing mode. I just want to record, and create. I like to leave the naming and editing for when I have set time to do so.
 
