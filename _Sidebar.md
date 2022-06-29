@@ -1,0 +1,1 @@
+[Log: Update June 29, 2022](https://github.com/SoundsLikeJonny/UCS-Voice-Naming-Tool/wiki/Dev-Logs#log-update-june-29-2022)
