@@ -1,4 +1,4 @@
-# 
+# Log: Update June 29, 2022
 
 After my initial Slack conversation with Tim, I created this GitHub page. I immediately got to thinking about all of the different ways that we would be able to overcome some of the challenges of text to speech. 
 
