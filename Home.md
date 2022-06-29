@@ -1,4 +1,4 @@
-# Welcome to the UCS-Voice-Naming-Tool wiki!
+# Welcome to the UCS Voice Naming Tool wiki!
 
 I'm Jon. I'll be working to make this tool a reality in my spare time.
 
