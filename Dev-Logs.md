@@ -10,6 +10,9 @@ Currently, I've worked on establishing some short-term, project goals. I put a g
 
 As for the tool itself, at the moment I have made a simple UI, with a drag-and-drop area, and some fields to enter the different category information. 
 
+![image](https://user-images.githubusercontent.com/12196935/176575727-16560931-d112-45b3-a5c8-7a7d859fa5a8.png)
+
+
 I had some difficulty trying to get python to compile within pycharm, and I've been trying to understand how to submit to GitHub since my experience is mainly with perforce. 
 
 Excited about where we will be in the coming weeks!
