@@ -1,3 +1,21 @@
+# Log: Update July 2, 2022
+
+Some more UI updates today!
+
+I'm thinking that we could have this temp filename that visually shows what fields will be added/removed and will show what requires manual input, what will be using speech-to-text, and what's optional.
+
+I've also included a section to manually override the CatID if the user wishes
+
+![ezgif-2-fdb8a50b10](https://user-images.githubusercontent.com/12196935/177016882-6ec8c2bd-83b6-4648-9d7d-7d2d09153636.gif)
+
+
+On the settings page, I've added a place to input the UCS .csv files if users wish to use a customized file.
+
+![image](https://user-images.githubusercontent.com/12196935/177016762-d1f2ce52-6a13-449b-b6a8-462463f349bb.png)
+
+Thanks for reading!
+
+
 # Log: Update July 1, 2022
 
 Lots of ideas have been pouring out in the past couple of days. From different functionality, to how we'll be handling automated unit testing, to prompting the user for third-party consent relating to the voice tech, to how we'll be attempting to speed up the analysis time, how we can handle errors, how we can create a global error correction model, a local one...AI correction? Persistent settings? A better UI design?
