@@ -1,3 +1,24 @@
+# Log: Update July 2, 2022
+
+Lots of ideas have been pouring out in the past couple days. From different functionality, to how we'll be handling automated unit testing, to prompting the user for third-party consent relating to the voice tech, to how we'll be attempting to speed up the analysis time, how we can handle errors, how we can create a global error correction model, a local one...AI correction? Persistent settings? A better UI design?
+
+I took some time to look into some of the libraries that will be used in making this tool. SpeechRecognition is a Python module that has a few APIs that we can use to handle the speech-to-text bulk of the tool. There are a few things to look into before solidifying that. What are the legal implications behind sharing a user's voice with the companies that make these APIs? More to research.
+
+There are a couple of other modules to look into as well. PyAudio for general audio manipulation, and another one that can detect spaces of noise between speech.
+
+As for the UI, I've added a few more fields today:
+- A field to specify whether to only analyze the start or end of files (as a way of saving time). Up to 120 seconds.
+- A field to specify an area to analyze for text, based on the user's chosen Start and End markers.
+- A field for custom take markers. Not exactly sure what for yet. Make to split the file into multiple files based on takes?
+- A customizable FXName template that can attempt to label the file FXName based on chosen wildcards that can insert certain text if found in the speech
+
+![image](https://user-images.githubusercontent.com/12196935/176991157-fcb7c507-62c8-4eaf-9d1c-5ea9c286e44b.png)
+
+I've also changed the color of the Drag & Drop section.
+
+That's all for now! More to come soon.
+
+
 # Log: Update June 29, 2022
 
 After my initial Slack conversation with Tim, I created this GitHub page. I immediately got to thinking about all of the different ways that we would be able to overcome some of the challenges of text to speech. 
