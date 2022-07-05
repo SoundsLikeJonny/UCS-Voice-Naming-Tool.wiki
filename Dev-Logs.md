@@ -1,3 +1,10 @@
+# Log: Update July 5, 2022
+
+Came across a simple Material theme to apply to the UI.
+
+![image](https://user-images.githubusercontent.com/12196935/177302031-30caf03a-3563-4ca1-b6ad-2d848e5e71c5.png)
+
+
 # Log: Update July 2, 2022
 
 Some more UI updates today!
