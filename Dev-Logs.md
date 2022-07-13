@@ -1,8 +1,103 @@
+# Log: Update July 13, 2020
+
+It's been a few days since I've given any major updates, so I figured I should! 
+
+Some minor changes have been made since the last log. Areas changed mainly include:
+- the UI (new window added)
+- automated tests
+- new test data
+
+> I spent a considerable amount of time trying to debug an issue where no single function wanted to read my '.wav' files. After much searching, with no results, I discovered my files were corrupted by GitHub's LFS conversion. Fun times ⏳
+
+
+***
+## Google Speech Recognition API time tests
+
+I spent some time looking into the speed of the Google Speech Recognition API in order to gather some metrics to work with.
+
+I used the `time.time()` function to get the time before calling the GSR API, and then called it again after the STT results came in. The difference between the two is the time taken for the whole file to be processed and text to be returned.
+
+I found the approximate time for the Google Speech to Text API to process 1 second of voice is between 0.06 and 0.17 seconds.
+
+Two files:
+- x1 8 seconds
+- x1 100 seconds
+
+File data:
+- 24 bit
+- 48Khz
+- 2 channels
+> A couple things to consider:  1. The effect that different bit depths, sample rates and channels have on the API calls were not factored into this test. 2. Internet speed was not considered. Each time the API is called, there is a small change in the time it takes to process the speech. 
+
+For example, in a series of API calls, the following times were shown on each call, run ten times, separately, on the same 8-second audio file. Each one is the total time divided by 8 to give a rough time-per-second:
+### Speech: "door closing heavy creaking"
+* 0.10067299008369446
+* 0.1209230124950409
+* 0.16493374109268188
+* 0.1466636061668396
+* 0.11550077795982361
+* 0.13094982504844666
+* 0.10052460432052612
+* 0.09868890047073364
+* 0.08651429414749146
+* 0.08166024088859558
+
+### Average per second          : 0.104834309220314
+### Average total time per file : 0.8386744737625119
+
+This shows how drastic the change in time can be. On the faster runs, we hit close to 0.086 seconds. On the longer ones, around 0.165 seconds.
+
+This second speed test was conducted on a 100 second clip of voice, that has the same phrase looped for the full length of the file.
+Adjusting for the total time to time-per-second, here are the results:
+### Speech, looped: "ambiences down by the river birds in the background in New Westminster water lapping against the shore boats driving by"
+> Can a boat drive? 🤔 
+* 0.0908750319480896
+* 0.08467741012573242
+* 0.06730304718017578
+* 0.06506705522537232
+* 0.08816150665283203
+* 0.08871432065963746
+* 0.08521945714950561
+* 0.06659796953201294
+* 0.06711288690567016
+* 0.06610565662384033
+
+### Average per second          : 0.0678959310054779
+### Average total time per file : 6.78959310054779
+
+
+This second test oddly shows a reduction in time-per-second. After rerunning the first test, I can confirm that the shorter 8 second file, takes longer per second, than the 100-second.
+
+
+This helps to give a rough idea of how long it may take to process larger files.
+It shows that a 30-minute recording could take up to 2.09 minutes to process. That's not really much of a time-saver. If you have 20 files to label, that's an easy 40 minutes of waiting.
+
+The GSR API does not directly allow for processing files of that length, so it doesn't matter anyway.
+
+One thing to explore is the use of multiprocessing to divide the file into larger chunks that can then be sent to the API in parallel.
+Each chunk could cut the time by the number of total chunks i.e. time = process-per-second/nchunks
+Doing this on the 30-min file with the UCSVNT tool setting total parallel chunks to 5, we could reduce the total time to 24 seconds from the original 2-minutes.
+
+***
+
+## File Confirmation Window on Drag & Drop
+A new window was added to allow users to confirm the files they wish to process.
+
+Users also have the option of skipping the file selection if they wish. In the future, this option will be part of a collection of persistent settings.
+
+
+<img src="https://user-images.githubusercontent.com/12196935/178679175-d9a06f95-1cc7-4b50-94fe-115c58cf8e45.gif" width="800"/>
+
+![image](https://user-images.githubusercontent.com/12196935/178680182-2a5a3227-d655-421a-9494-86cb232bc745.png)
+
+
+
 # Log: Update July 5, 2022
 
 Came across a simple Material theme to apply to the UI.
 
 ![image](https://user-images.githubusercontent.com/12196935/177302031-30caf03a-3563-4ca1-b6ad-2d848e5e71c5.png)
+
 
 
 # Log: Update July 2, 2022
