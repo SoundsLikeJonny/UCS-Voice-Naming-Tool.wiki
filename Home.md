@@ -2,7 +2,7 @@
 
 On this Wiki, you'll see posts about the project status, challenges, research, and much more.
 
-Check out the [Dev Logs](https://github.com/SoundsLikeJonny/UCS-Voice-Naming-Tool/wiki/Dev-Logs) to see the most recent status of the tool, or browse through the [Source Code](https://github.com/SoundsLikeJonny/UCS-Voice-Naming-Tool/tree/dev)
+Check out the [Dev Logs](https://github.com/SoundsLikeJonny/UCS-Voice-Naming-Tool/wiki/Dev-Logs) to see the most recent status of the tool, or browse through the [Source Code](https://github.com/SoundsLikeJonny/UCS-Voice-Naming-Tool/tree/dev/UCS%20Voice%20Naming%20Tool)
 
 While speech-to-text technology has a large window for adding errors, I hope that this tool will work to provide rough labeling of files, and/or metadata, before the editing process.
 
