@@ -1,4 +1,6 @@
 # Logs
+[Log: Update Aug 02, 2020](https://github.com/SoundsLikeJonny/UCS-Voice-Naming-Tool/wiki/Dev-Logs/_edit#log-update-aug-02-2020)
+
 [Log: Update July 13, 2020](https://github.com/SoundsLikeJonny/UCS-Voice-Naming-Tool/wiki/Dev-Logs#log-update-july-13-2020)
 
 [Log: Update July 5, 2022](https://github.com/SoundsLikeJonny/UCS-Voice-Naming-Tool/wiki/Dev-Logs#log-update-july-5-2022)
