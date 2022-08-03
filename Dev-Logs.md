@@ -1,3 +1,39 @@
+# Log: Update Aug 02, 2020
+
+## .csv Files
+- .csv Files can now be imported into the app
+- These get converted into a .feather file that will always be used for reference until a new .csv is imported
+- The top 2-4 rows need to be deleted before importing so it's just the column title at the top
+
+## "Voice" tab layout
+- Filename section fields are now in order of how the actual filename is laid out.
+- Override CatID Combobox now has all the appropriate CatID info thanks to the pandas module and the .csv importing system mentioned previously
+
+## File confirmation page
+- Now shows the .wav info when a file is selected
+
+![image](https://user-images.githubusercontent.com/12196935/182500055-c69341f6-28cf-4425-84d6-9440f6891e45.png)
+
+
+## Speech Analysis
+- The speech analysis process will now scan files for non-silent regions, according to a threshold (default is -30dB), and then export those files as chunks to the users 'Temp' file folder. Each file then gets processed with STT individually. Doing it this way will open up the possibility of creating a thread pool to divide the analysis. Temp files then get deleted when done. 
+> See bottom left of next picture for path example
+
+![image](https://user-images.githubusercontent.com/12196935/182500713-176abd04-e2fb-449d-b65a-71ca9404bae8.png)
+
+
+## Other Notes
+- Investigations into the use of Natural Language Processing have begun. This will be a significant effort to bring to fruition
+
+
+## Slight update to UI
+- Darker drop region
+- Groupboxes that are checked will now turn their text white. And will turn grey when off. Previously they remained grey. Groupboxes that are not checkable (e.g. CreatorID and SourceID), remain white
+
+![image](https://user-images.githubusercontent.com/12196935/182497799-711295fe-dbfc-4321-8f3b-bc6948ea40bf.png)
+
+***
+
 # Log: Update July 13, 2020
 
 It's been a few days since I've given any major updates, so I figured I should! 
